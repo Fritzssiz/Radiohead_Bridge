@@ -1,0 +1,112 @@
+.frame {
+  background-color: #111111;
+  overflow: hidden;
+  width: 100%;
+  min-width: 1440px;
+  min-height: 1024px;
+  position: relative;
+}
+
+.frame .text-wrapper {
+  position: absolute;
+  top: 0;
+  left: 224px;
+  width: 1352px;
+  font-family: "thebendsfont", sans-serif;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: 128px;
+  letter-spacing: 0;
+  line-height: normal;
+}
+
+.frame .a-moon-shaped-pool {
+  position: absolute;
+  top: 160px;
+  left: 637px;
+  width: 457px;
+  height: 457px;
+  object-fit: cover;
+}
+
+.frame .the-king-of-limbs {
+  position: absolute;
+  top: 601px;
+  left: 1134px;
+  width: 180px;
+  height: 184px;
+  object-fit: cover;
+}
+
+.frame .hail-to-the-thief {
+  position: absolute;
+  top: 701px;
+  left: 450px;
+  width: 270px;
+  height: 270px;
+  object-fit: cover;
+}
+
+.frame .amnesiac {
+  position: absolute;
+  top: 819px;
+  left: 1129px;
+  width: 185px;
+  height: 185px;
+  object-fit: cover;
+}
+
+.frame .in-rainbows {
+  position: absolute;
+  top: 700px;
+  left: 61px;
+  width: 317px;
+  height: 317px;
+  object-fit: cover;
+}
+
+.frame .OK-computer {
+  position: absolute;
+  top: 154px;
+  left: 61px;
+  width: 524px;
+  height: 524px;
+  object-fit: cover;
+}
+
+.frame .the-bends {
+  position: absolute;
+  top: 160px;
+  left: 1134px;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.frame .pablo-honey {
+  position: absolute;
+  top: 374px;
+  left: 1134px;
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+
+.frame .kid-a {
+  position: absolute;
+  top: 667px;
+  left: 764px;
+  width: 304px;
+  height: 304px;
+  object-fit: cover;
+}
+
+.frame a img {
+  transition: transform 0.2s ease, filter 0.2s ease;
+}
+
+.frame a img:hover {
+  transform: scale(1.05);
+  filter: brightness(1.15);
+  z-index: 10;
+}

@@ -1,0 +1,48 @@
+body {
+  background-color: #111111;
+}
+
+/* The phone "frame" */
+.frame {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  aspect-ratio: 440 / 956;
+  margin: 0 auto;
+  background-color: #111111;
+  overflow: hidden;
+  container-type: inline-size;
+}
+
+/* Title */
+.frame .text-wrapper {
+  position: absolute;
+  left: calc(88 / 440 * 100%);
+  top: calc(53 / 956 * 100%);
+  width: calc(288 / 440 * 100%);
+  font-family: "thebendsfont", Helvetica, sans-serif;
+  font-weight: 400;
+  color: #ffffff;
+  font-size: calc(36 / 440 * 100cqw);
+  line-height: normal;
+}
+
+/* Every album is placed from its four numbers (--x, --y, --w, --h) */
+.frame img {
+  position: absolute;
+  left: calc(var(--x) / 440 * 100%);
+  top: calc(var(--y) / 956 * 100%);
+  width: calc(var(--w) / 440 * 100%);
+  height: calc(var(--h) / 956 * 100%);
+  object-fit: cover;
+}
+
+.frame .OK-computer          { --x: 22;  --y: 169; --w: 180; --h: 180; }
+.frame .a-moon-shaped-pool   { --x: 258; --y: 169; --w: 138; --h: 138; }
+.frame .in-rainbows          { --x: 267; --y: 328; --w: 129; --h: 129; }
+.frame .kid-a                { --x: 60;  --y: 358; --w: 104; --h: 120; }
+.frame .hail-to-the-thief    { --x: 22;  --y: 487; --w: 180; --h: 180; }
+.frame .the-bends            { --x: 232; --y: 493; --w: 180; --h: 180; }
+.frame .pablo-honey          { --x: 22;  --y: 681; --w: 129; --h: 121; }
+.frame .amnesiac             { --x: 202; --y: 718; --w: 205; --h: 212; }
+.frame .the-king-of-limbs    { --x: 22;  --y: 816; --w: 129; --h: 129; }
