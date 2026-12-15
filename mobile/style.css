@@ -46,3 +46,12 @@ body {
 .frame .pablo-honey          { --x: 22;  --y: 681; --w: 129; --h: 121; }
 .frame .amnesiac             { --x: 202; --y: 718; --w: 205; --h: 212; }
 .frame .the-king-of-limbs    { --x: 22;  --y: 816; --w: 129; --h: 129; }
+
+.site-footer {
+  background-color: #111111;
+  color: #9a9a9a;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  text-align: center;
+  padding: 24px;
+}
